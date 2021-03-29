@@ -1,5 +1,5 @@
 * Teletext Reference
-https://www.etsi.org/deliver/etsi_en/300700_300799/300706/01.02.01_60/en_300706v010201p.pdf
+[[https://www.etsi.org/deliver/etsi_en/300700_300799/300706/01.02.01_60/en_300706v010201p.pdf][https://www.etsi.org/deliver/etsi_en/300700_300799/300706/01.02.01_60/en_300706v010201p.pdf]]
 
 | *Feature* | *Latest important Fix - Working Since* |
 | Blink | 1.1.0 |
