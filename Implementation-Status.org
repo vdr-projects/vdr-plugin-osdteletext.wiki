@@ -8,8 +8,8 @@
 | X/26 | missing (1) |
 | X/25 | missing (2) |
 
-(1) X/26 support is required at least for displaying special non-default national chars - not an easy task to implement, contributors are welcome!!!
-(2) dynamic line 25 for colored buttons
+ * (1) X/26 support is required at least for displaying special non-default national chars - not an easy task to implement, contributors are welcome!!!
+ * (2) dynamic line 25 for colored buttons
 
 ** Reference pages
 *** Channel: 3sat
