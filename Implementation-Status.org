@@ -5,11 +5,9 @@
 | Blink | 1.1.0 |
 | Hidden Text | 1.1.0 |
 | "main support" | < 0.9.8 |
-| X/26 | missing (1) |
-| TOP navigation | missing (2) |
+| Non-spacing attributes and additional characters | missing / ETSI "12.3.1 Use of Packets X/26" |
+| TOP navigation | missing / ETSI "11.2 Navigation via TOP" |
 
- * (1) X/26 support is required at least for displaying special non-default national chars - not an easy task to implement, contributors are welcome!!!
- * (2) dynamic line 25 for colored buttons according to TOP information in page
 
 ** Reference pages
 *** Channel: 3sat
