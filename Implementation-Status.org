@@ -5,9 +5,11 @@
 | Blink | 1.1.0 |
 | Hidden Text | 1.1.0 |
 | "main support" | < 0.9.8 |
-| Non-spacing attributes and additional characters | missing / ETSI "12.3.1 Use of Packets X/26" |
+| Non-spacing attributes and additional characters | partially / ETSI "12.3.1 Use of Packets X/26" |
+| X/26: Set Active Position | 2.0.0 |
+| X/26: G0 character without diacritical mark ("@") | 2.0.0 |
+| X/26: G0 character with diacritical mark | 2.0.0 |
 | TOP navigation | missing / ETSI "11.2 Navigation via TOP" |
-
 
 ** Reference pages
 *** Channel: 3sat
