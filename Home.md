@@ -1,1 +1,3 @@
 Welcome to the vdr-plugin-osdteletext wiki!
+
+See Table-of-Contents (left) for more...
