@@ -1,0 +1,14 @@
+* OSD-Features
+
+| *Feature* | *Since* |
+| Text Vertical Offset Shift | 0.9.8 |
+| 'Half' Mode | 1.0.3 |
+| 24-line mode | 1.0.4 |
+| In-OSD-Config | 1.1.0 |
+| Optional black frame | 1.1.0 |
+| Status/Hint line 25 | 1.1.0 |
+| Temporary Stop of page update | 1.1.1 |
+| Multi-Level Hotkey support | >= 2.2.0 (under development) |
+| Multi-Presets for OSD support | => 2.2.0 (under development) |
+
+(TODO: others < 0.9.8)
