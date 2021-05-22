@@ -2,6 +2,6 @@
 
 | *Feature* | *Since* |
 | Channel Switch: show cached pages received during previous live view ("cached" mode) | < 0.9.8 |
-| Channel Switch: toggle receiver to selected channel in case free tuner or same transponder ("tuned" mode) | 2.1.0 (under development) |
+| Channel Switch: toggle receiver to selected channel in case free tuner or same transponder ("tuned" mode) | 2.1.0 |
 
 (TODO: others < 0.9.8)
