@@ -6,7 +6,7 @@
 | 24-line mode | 1.0.4 |
 | In-OSD-Config | 1.1.0 |
 | Optional black frame | 1.1.0 |
-| Status/Hint line 25 | 1.1.0 |
+| Hotkey line 25 | 1.1.0 |
 | Temporary Stop of page update | 1.1.1 |
 | Multi-Level Hotkey support | 2.2.0 |
 | Multi-Presets for OSD support | 2.2.0 |
