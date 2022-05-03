@@ -10,5 +10,6 @@
 | Temporary Stop of page update | 1.1.1 |
 | Multi-Level Hotkey support | 2.2.0 |
 | Multi-Presets for OSD support | 2.2.0 |
+| 3-state footer line | 2.3.0 |
 
 (TODO: others < 0.9.8)
